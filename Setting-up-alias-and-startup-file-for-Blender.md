@@ -9,16 +9,24 @@
     ```sh
     alias blender='/Applications/blender.app/Contents/MacOS/blender -P /path/to/brender/intialize_blender/init_script.py'
     ```
-5. Restart the terminal. Now every time we do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting, render and camera.
+5. Restart the terminal. Now every time we do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting.
 
-6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for coding + visualization.
+6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for script-based visualization.
 
-Now run `$ blender` from the terminal. You should see two Blender windows like [this](https://i.imgur.com/9EYTzDD.png).
+Now once you run:
+```sh
+$ blender
+```
+from the terminal, you should see two Blender windows (especially convenient if you use two screens).
 
-![macos_blender_windows](https://i.imgur.com/9EYTzDD.png)
+![window1](https://i.imgur.com/p5xJ0xE.png)
+- (_left_) code editor in case we want to run or edit a large script
+- (_right_) python console that uses Blender's bundled Python 3 (most of the time we'll be using this console)
+- (_down_) code editor log
 
-From left to right:
-- code editor in case we want to run or edit a large script;
-- python console that uses Blender's bundled Python 3 (most of the time we'll be using this console);
-- 3D viewport with all the objects of our scene;
-- rendered image, which is now just empty.
+![window2](https://i.imgur.com/DlvGyUN.png)
+- (_left_) 3D viewport with all the objects of our scene
+- (_middle_) rendered image will be displayed here, which is now just empty
+- (_right_) `Properties` tab with all the material and object properties
+
+Feel free to readjust sizes and positions of each screen.

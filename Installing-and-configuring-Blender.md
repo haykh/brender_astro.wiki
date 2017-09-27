@@ -8,6 +8,8 @@ We'll next download and install the main Blender app. This requires several hund
 ### Installing and configuring Blender
 1. Download Blender app from [here](https://www.blender.org/download/).
 2. Drag and drop Blender app to the Applications folder.
+> We then need to adjust some of the Blender import/export files. You can do it manually following steps 3-6, or if you have version 2.79 you can simply download the already fixed files and replace the original ones (see step 7).
+
 3. Navigate to the following folder (`2.**` is your Blender version, which in my case is `2.79`):
 	```sh
 	$ cd /Applications/blender.app/Contents/Resources/2.**/scripts/addons/io_scene_obj/
@@ -24,7 +26,7 @@ We'll next download and install the main Blender app. This requires several hund
 	    illum = int(line_split[1])
     # ...
 	```
-6. In the same file comment out the following line:
+5. In the same file comment out the following line:
 	```python
 	# ...
 	if emit_value > 1e-6:
@@ -37,7 +39,7 @@ We'll next download and install the main Blender app. This requires several hund
 		context_material.ambient = 0.0
 	# ...
 	```
-7. Save the file and open `export_obj.py`. Add this line and save the file:
+6. Save the file and open `export_obj.py`. Add this line and save the file:
 	```python
 	# ...
 		elif mat.use_transparency and mat.transparency_method == 'RAYTRACE':
@@ -50,14 +52,18 @@ We'll next download and install the main Blender app. This requires several hund
     # ...
 	```
 
-Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files), so you can just download and replace the original ones (for Blender 2.79).
+7. Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files) for Blender 2.79, so you can just download and replace the original ones which are in here `/Applications/blender.app/Contents/Resources/2.79/scripts/addons/io_scene_obj/`.
 
 ### Configuring Blender's bundled python
-For Blender version 2.79 run `setup_python.sh` with `$ bash setup_python.sh` from the `setup_python/` directory. This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender, and `matplotlib` to be able to convert data to `.bvox`.
+- For Blender version 2.79 (on Mac) do:
+	```sh
+	$ bash setup_python.sh
+	```
+	from the `setup_python/` directory (where the `get-pip.py` file is). This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender, and `matplotlib` to be able to convert data to `.bvox`.
 
-For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have something like this:
-```sh
-$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
-$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
-$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
-```
+- For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have Blender's bundled python run the `get-pip.py` file (to install `pip`), and then run the newly installed Blender's bundled pip to install `h5py` and `matplotlib`. Something like this:
+	```sh
+	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
+	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
+	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
+	```
