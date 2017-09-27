@@ -7,10 +7,10 @@
     * [Creating a star](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#creating-a-neutron-star)
     * [Deleting object](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#deleting-the-object)
     * [Interactive viewport](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#interactive-viewport)
-- [Volumetric data][voxel]
+- [Plotting 3D volumetric data][voxel]
     * [Generating VOXEL](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#generating-voxel-data)
     * [Making volume plot](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#making-volumetric-plot)
-- [Particle data][prtl]
+- [Visualizing particles][prtl]
     * [Exporting raw data](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#generating-raw-particle-data-for-tristan)
     * [Making particle plot](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#making-particle-plot)
 ---

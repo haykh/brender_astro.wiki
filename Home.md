@@ -9,8 +9,8 @@
 ### Working with BRender
 
 - [Basics of BRender][basic]
-- [Volumetric data plot][voxel]
-- [Particle data][prtl]
+- [Plotting 3D volumetric data][voxel]
+- [Visualizing particles][prtl]
 
 [inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
 [conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
