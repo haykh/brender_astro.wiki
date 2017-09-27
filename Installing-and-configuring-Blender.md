@@ -53,10 +53,11 @@ We'll next download and install the main Blender app. This requires several hund
 Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files), so you can just download and replace the original ones (for Blender 2.79).
 
 ### Configuring Blender's bundled python
-For Blender version 2.79 run `setup_python.sh` with `$ bash setup_python.sh` from the `setup_python/` directory. This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender.
+For Blender version 2.79 run `setup_python.sh` with `$ bash setup_python.sh` from the `setup_python/` directory. This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender, and `matplotlib` to be able to convert data to `.bvox`.
 
 For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have something like this:
 ```sh
 $ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
 $ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
+$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
 ```

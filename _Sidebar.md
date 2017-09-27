@@ -13,6 +13,10 @@
 - [Visualizing particles][prtl]
     * [Exporting raw data](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#generating-raw-particle-data-for-tristan)
     * [Making particle plot](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#making-particle-plot)
+- [Plotting the field lines][fldln]
+    * [Making trajectories](https://github.com/haykh/brender_astro/wiki/Plotting-the-field-lines#making-trajectories)
+    * [Visualizing field lines](https://github.com/haykh/brender_astro/wiki/Plotting-the-field-lines#visualizing-field-lines)
+
 ---
 - [Blender installation][inst]
 - [Configuring Blender startup][conf]
@@ -23,3 +27,4 @@
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
+[fldln]: https://github.com/haykh/brender_astro/wiki/Plotting-the-field-lines
