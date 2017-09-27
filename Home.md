@@ -1,3 +1,4 @@
+# BRender
 ## Python-based data visualization module for Blender
 _Designed for TRISTAN particle-in-cell code output_
 
