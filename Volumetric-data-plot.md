@@ -1,4 +1,4 @@
-Before starting this section make sure to have a camera set up. The presence of a bounding box would also help a lot. So before moving forward, check [previous tutorial](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender) on basics of BRender.
+Before starting this section make sure to have a camera set up. Also if there's a bounding box in the scene, it's generally easier to navigate and understand the directions in space. So before moving forward, check [previous tutorial](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender) on basics of BRender.
 
 ### Generating VOXEL data
 In general BRender is not constrained to any specific code output, and can be fed by any sort of Blender VOXEL (volumetric pixel) data file generated in advance. So if you know how to generate a `.bvox` file from a specific code output, feel free to skip to the next section where we'll be making a volumetric plot.
@@ -45,4 +45,24 @@ bvoxfile = to_bvox.makeBvox(out_path, fname, valueFunc, normalizeFunc, max_val, 
 ```
 
 ### Making volumetric plot
-Now that we have a `.bvox` file and a path to it stored in the `bvoxfile` variable, you need to
+Now that we have a `.bvox` file and a path to it stored in the `bvoxfile` variable, we need to specify a colormap and an intensity. Both of those parameters can be adjusted later, so don't take them too seriously (we can actually even skip, as they're optional variables):
+```python
+cmap = [[0.0, # <-- this is the position of the first color tag
+            (0, 0, 1, 0)], # <-- this is the color in terms of (r, g, b, a)
+        [0.2,
+            (0, 0, 1, 0.5)],
+        [1,
+            (1, 0, 0, 1.)]]
+intens = 20.
+```
+We now can make a volumetric plot:
+```python
+volume_cube = brender.createVolumePlot(bvoxfile, cmap, name, intens)
+```
+This creates a cube and fills it in according to voxel data. Below is a rendering result of such a plot.
+
+![volrender](https://i.imgur.com/Ib4GKVh.png)
+
+Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as show below.
+
+![cmap](https://lh5.googleusercontent.com/K1_fpvzZVtiX3IYFxaoXfWwybtc-laOxv7QMBhwhg7DMVoh5fblzMXW3bNwpZEiAnsyaQGBCa0g0Q8E=w1920-h935)

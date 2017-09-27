@@ -1,4 +1,4 @@
-# BRender
+## BRender wiki
 [Home][hom]
 1. [Blender installation][inst]
 2. [Configuring Blender startup][conf]

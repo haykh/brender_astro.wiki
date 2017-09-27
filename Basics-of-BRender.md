@@ -30,7 +30,7 @@ my_cam.ortho_scale = 3.5 # <- orthographic scale for type 'ORTHO' camera type on
 
 If you want to explore the attributes further, feel free to navigate cursor on different parameters in the Properties bar. When hovering over, Blender will show the python script for the attribute, such as `bpy.data.cameras['Camera'].type`, where `bpy.data.cameras['Camera']` is our `my_cam` object.
 
-![2dada](https://media.giphy.com/media/xT9IgKNMXqJA97aZPO/giphy.gif)
+![cam](https://media.giphy.com/media/xT9IgKNMXqJA97aZPO/giphy.gif)
 
 
 ### Rendering
