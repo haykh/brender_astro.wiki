@@ -9,4 +9,4 @@ _Designed for TRISTAN particle-in-cell code output_
 1. [[Installing and configuring Blender|Installing and configuring Blender]]
 2. [[Setting up alias and startup file for Blender|Setting up alias and startup file for Blender]]
 3. [[Basics of BRender|Basics of BRender]]
-4. [[Volumetric data|Volumetric data]
+4. [[Volumetric data plot|Volumetric data plot]

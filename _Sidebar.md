@@ -7,4 +7,4 @@
 [inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
 [conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
-[voxel]: 
+[voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
