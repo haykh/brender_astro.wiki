@@ -77,6 +77,13 @@ We can also change the material parameters, such as the emission intensity for t
 
 ![bbox color](https://lh3.googleusercontent.com/agsSGOy74QGDdZl9VENWSBHslLJC6O--aiqwk-Yy_TFjFA9bzO56HnYiJLQWOHTTeleXnvlHyMLB-tQ=w1920-h935)
 
+### Deleting the object
+
+To ensure that all the related materials and textures are deleted from the scene, it is highly recommended to use the predefined BRender function `brender.delete_object()` to remove the objects. This function takes as an argument the full name of the object. To delete, say, the bounding box, we'd use something like:
+```python
+brender.delete_object('bbox_A')
+```
+
 ### Interactive viewport
 Sometimes when we need to briefly look at the render result from different angles to choose the right perspective, we can do this without actually rendering the image itself in a sort of interactive render regime.
 

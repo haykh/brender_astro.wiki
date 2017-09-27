@@ -65,6 +65,6 @@ This creates a cube and fills it in according to voxel data. Below is a renderin
 
 Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as shown below (or [here](https://giphy.com/gifs/3ov9jNmobxXefLjFEQ/fullscreen)).
 
-> We can also enable the interactive viewport to look at the result from different angles on the fly (see [this link]() on how to do this).
+> We can also enable the interactive viewport to look at the result from different angles on the fly (see [this link](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#interactive-viewport) on how to do this).
 
 ![cmap](https://lh4.googleusercontent.com/hHkG2U8msJOkyhxaDj3YBaY3t7V0zJ_tsbV8fLojLTRuqEB1P-9BWdW8z4o11ZZPKCv4vk3djZljs_k=w1920-h935)

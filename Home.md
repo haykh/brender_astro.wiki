@@ -14,4 +14,4 @@ _Designed for TRISTAN particle-in-cell code output_
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 
-> Some of the features are borrowed from [AstroBlend](http://www.astroblend.com/).
+> Some of the features are copied from [AstroBlend](http://www.astroblend.com/).
