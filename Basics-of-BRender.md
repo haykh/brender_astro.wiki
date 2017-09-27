@@ -76,3 +76,10 @@ b_box.dimensions = (2, 1, 7)
 We can also change the material parameters, such as the emission intensity for the bounding box (or anything else). The easiest way to do this is to access the material tab in the Properties and adjust the relevant numbers (see the animation below or [here](https://giphy.com/gifs/3ohhwFIRqW0JrctLTW/fullscreen)).
 
 ![bbox color](https://lh3.googleusercontent.com/agsSGOy74QGDdZl9VENWSBHslLJC6O--aiqwk-Yy_TFjFA9bzO56HnYiJLQWOHTTeleXnvlHyMLB-tQ=w1920-h935)
+
+### Interactive viewport
+Sometimes when we need to briefly look at the render result from different angles to choose the right perspective, we can do this without actually rendering the image itself in a sort of interactive render regime.
+
+To do this, activate `Rendered` viewport shading option in the 3D viewport as shown in the animation below (or via the [link](https://giphy.com/gifs/l378md27Q5riS1YQw/fullscreen)). The resulting interactive regime is shown [here](https://giphy.com/gifs/3o7aD5JDwHj6lpnmec/fullscreen).
+
+![rendered](https://media.giphy.com/media/l378md27Q5riS1YQw/giphy.gif)
