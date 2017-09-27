@@ -5,7 +5,7 @@ _Designed for TRISTAN particle-in-cell code output_
 
 ### Step-by-step guide (OS X)
 
-* [[Installing and configuring Blender|installing-and-configuring-blender]]
+* [[Installing and configuring Blender|somewheretogo]]
 * [[Setting alias and startup file for Blender|2]]
 * [[Basics of BRender|3]]
 
