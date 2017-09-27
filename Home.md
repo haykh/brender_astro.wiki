@@ -18,6 +18,6 @@
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
-[fldln]: https://github.com/haykh/brender_astro/wiki/Plotting-the-field-lines
+[fldln]: https://github.com/haykh/brender_astro/wiki/Field-line-plot
 
 > Some of the features are copied from [AstroBlend](http://www.astroblend.com/).
