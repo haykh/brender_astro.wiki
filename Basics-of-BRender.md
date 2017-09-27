@@ -77,6 +77,16 @@ We can also change the material parameters, such as the emission intensity for t
 
 ![bbox color](https://lh3.googleusercontent.com/agsSGOy74QGDdZl9VENWSBHslLJC6O--aiqwk-Yy_TFjFA9bzO56HnYiJLQWOHTTeleXnvlHyMLB-tQ=w1920-h935)
 
+### Creating a neutron star
+
+Sometimes it's useful to visualize a simple object (such as a star) along with the simulation results to give a sense about the scales involved. In BRender you can do this by simply typing:
+```python
+name = 'neutron_star'
+size = 0.05 # <-- this specifies the size
+ns_obj = brender.createNetronStar(name, size) # <-- loc = (X,Y,Z) and color = (R,G,B) are optional parameters here
+```
+You can later adjust all the parameters from the Properties tab.
+
 ### Deleting the object
 
 To ensure that all the related materials and textures are deleted from the scene, it is highly recommended to use the predefined BRender function `brender.delete_object()` to remove the objects. This function takes as an argument the full name of the object. To delete, say, the bounding box, we'd use something like:
