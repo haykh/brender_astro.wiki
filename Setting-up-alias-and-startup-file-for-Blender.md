@@ -5,7 +5,7 @@
     $ git clone https://github.com/haykh/brender_astro.git
     ```
 2. Then navigate to `initialize_blender/` inside the cloned repository and open `init_script.py`.
-3. Modify the path in the 2-nd line writing the correct path to the downloaded repo. Also set the render directory, where all your renders will be changed (line 35). This can be modified later on the fly.
+3. Modify the path in the 2-nd line writing the correct path to the downloaded repo.
 4. Open `bash_profile` with `$ open -e ~/.bash_profile` and add the following line with a correct path to the downloaded repo:
 
     ```sh
@@ -25,4 +25,4 @@ From left to right:
 - 3D viewport with all the objects of our scene;
 - rendered image, which is now just empty.
 
-In 3D viewport you should already see a camera and an "Empty" object created. The latter is basically a point where the camera is directed. 
+In 3D viewport you should already see a camera and an "Empty" object created. The latter is basically a point where the camera is directed.

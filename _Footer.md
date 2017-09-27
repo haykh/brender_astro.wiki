@@ -1,1 +1,1 @@
-Contact (hakobyan[at]astro[dot]princeton[dot]edu) if you have any questions or difficulties.
+Contact me at hakobyan[at]astro[dot]princeton[dot]edu if you have any questions or difficulties.
