@@ -1,1 +1,1 @@
-Contact [me](https://haykh.tumblr.com/contactme) if you have any questions or difficulties.
+Contact (hakobyan[at]astro[dot]princeton[dot]edu) if you have any questions or difficulties.
