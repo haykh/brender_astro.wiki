@@ -65,4 +65,4 @@ This creates a cube and fills it in according to voxel data. Below is a renderin
 
 Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as show below.
 
-![cmap](https://lh5.googleusercontent.com/K1_fpvzZVtiX3IYFxaoXfWwybtc-laOxv7QMBhwhg7DMVoh5fblzMXW3bNwpZEiAnsyaQGBCa0g0Q8E=w1920-h935)
+![cmap](https://lh4.googleusercontent.com/hHkG2U8msJOkyhxaDj3YBaY3t7V0zJ_tsbV8fLojLTRuqEB1P-9BWdW8z4o11ZZPKCv4vk3djZljs_k=w1920-h935)
