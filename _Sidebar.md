@@ -1,17 +1,18 @@
 ## BRender wiki
 [Home][hom]
-1. [Blender installation][inst]
-2. [Configuring Blender startup][conf]
-3. [BRender basics][basic]
+- [Blender installation][inst]
+- [Configuring Blender startup][conf]
+---
+- [BRender basics][basic]
     * [Camera](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#camera)
     * [Rendering](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#rendering)
     * [Bounding box](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#bounding-box)
     * [Deleting object](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#deleting-the-object)
     * [Interactive viewport](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#interactive-viewport)
-4. [Volumetric data][voxel]
+- [Volumetric data][voxel]
     * [Generating VOXEL](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#generating-voxel-data)
     * [Making volume plot](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#making-volumetric-plot)
-5. [Particle data][prtl]
+- [Particle data][prtl]
     * [Exporting raw data](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#generating-raw-particle-data-for-tristan)
     * [Making particle plot](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#making-particle-plot)
 
