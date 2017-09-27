@@ -3,7 +3,7 @@ _Designed for TRISTAN particle-in-cell code output_
 
 > Some of the features are borrowed from [AstroBlend](http://www.astroblend.com/).
 
-### Step-by-step guide (OS X)
+### Step-by-step guide (OS XXdasda)
 
 1. [[Installing and configuring Blender|Installing and configuring Blender]]
 2. [[Setting up alias and startup file for Blender|Setting up alias and startup file for Blender]]
