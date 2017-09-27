@@ -1,0 +1,1 @@
+Now that you have everything set up let's try to do some basics.
