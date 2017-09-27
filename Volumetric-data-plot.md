@@ -63,6 +63,6 @@ This creates a cube and fills it in according to voxel data. Below is a renderin
 
 ![volrender](https://i.imgur.com/Ib4GKVh.png)
 
-Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as show below.
+Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as shown below (or [here](https://giphy.com/gifs/3ov9jNmobxXefLjFEQ/fullscreen)).
 
 ![cmap](https://lh4.googleusercontent.com/hHkG2U8msJOkyhxaDj3YBaY3t7V0zJ_tsbV8fLojLTRuqEB1P-9BWdW8z4o11ZZPKCv4vk3djZljs_k=w1920-h935)

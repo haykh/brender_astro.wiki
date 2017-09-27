@@ -73,6 +73,6 @@ b_box.dimensions = (2, 1, 7)
 
 > __Important note__: I naturally prefer to keep everything simple, so all the visualization made in this module will be rescaled and plotted in the 2x2 cube centered in the (0,0,0).
 
-We can also change the material parameters, such as the emission intensity for the bounding box (or anything else). The easiest way to do this is to access the material tab in the Properties and adjust the relevant numbers (see the animation below).
+We can also change the material parameters, such as the emission intensity for the bounding box (or anything else). The easiest way to do this is to access the material tab in the Properties and adjust the relevant numbers (see the animation below or [here](https://giphy.com/gifs/3ohhwFIRqW0JrctLTW/fullscreen)).
 
 ![bbox color](https://lh3.googleusercontent.com/agsSGOy74QGDdZl9VENWSBHslLJC6O--aiqwk-Yy_TFjFA9bzO56HnYiJLQWOHTTeleXnvlHyMLB-tQ=w1920-h935)
