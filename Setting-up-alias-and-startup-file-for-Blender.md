@@ -14,3 +14,6 @@
 5. Restart the terminal. Now every time you do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting, render and camera.
 
 6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for coding + visualization.
+
+7. Now run `$ blender` from the terminal. You should see two blender windows.
+![macos_blender_windows](https://i.imgur.com/9EYTzDD.png)
