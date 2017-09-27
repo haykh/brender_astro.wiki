@@ -24,5 +24,3 @@ From left to right:
 - python console that uses Blender's bundled Python 3 (most of the time we'll be using this console);
 - 3D viewport with all the objects of our scene;
 - rendered image, which is now just empty.
-
-In 3D viewport you should already see a camera and an "Empty" object created. The latter is basically a point where the camera is directed.
