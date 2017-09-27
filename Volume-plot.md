@@ -1,0 +1,48 @@
+Before starting this section make sure to have a camera set up. The presence of a bounding box would also help a lot. So before moving forward, check [previous tutorial](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender) on basics of BRender.
+
+### Generating VOXEL data
+In general BRender is not constrained to any specific code output, and can be fed by any sort of Blender VOXEL (volumetric pixel) data file generated in advance. So if you know how to generate a `.bvox` file from a specific code output, feel free to skip to the next section where we'll be making a volumetric plot.
+
+Here we'll discuss how to generate a `.bvox` file for TRISTAN output (`hdf5`), which will be later used to make a plot. We first need to specify several paths and names (all this is done in the Blender console):
+
+```python  
+out_path = '/output/dir/for/bvox/' # <-- make sure to have slash in the end
+fname = '/code/output/dir/flds.tot.001' # <-- this one is specifically a TRISTAN output file
+prefix = 'dens' # <-- this is the prefix name of the file, in our case - density
+```
+
+Let's say we want to plot a density. For that we specify a value function which takes the code data as an input and outputs the desired field in the right form:
+
+```python
+def valueFunc(data):
+    return data['dens'].value # <-- we output whatever is under 'dens' key value
+```
+
+---
+> You could think of something more complicated, like a current density normalized by the distance to the center of the grid squared (this is relevant to pulsar magnetosphere simulations).
+```python
+def valueFunc(data):
+    sx, sy, sz = data['jx'].value.shape
+    halfx, halfy, halfz = map(np.floor, np.array([sx, sy, sz]*0.5))
+    rsquared = np.array([[[((x - halfx)**2 + (y - halfy)**2 + (z - halfz)**2) for x in range(sx)] for y in range(sy)] for z in range(sz)])
+    return np.sqrt(np.array(data['jx'].value)**2 + np.array(data['jy'].value)**2 + np.array(data['jz'].value)**2) * rsquared
+```
+---
+We also specify a normalization function:
+```python
+def normalizeFunc(value):
+    return np.log(1. + value) # <-- accepts real value and outputs normalized value
+```
+Another option to specify is the maximum value. After the normalization, any value in the 3D grid above that maximum value will be diminished and set to that value.
+
+```python
+max_val = 0.1 # <-- our function does the following val[val > max_val] = max_val
+```
+Ok, now we are ready to output a `.bvox` file in the directory specified above.
+```python
+bvoxfile = to_bvox.makeBvox(out_path, fname, valueFunc, normalizeFunc, max_val, prefix)
+# now bvoxfile is a string containing the path to the generated .bvox file
+```
+
+### Making volumetric plot
+Now that we have a `.bvox` file and a path to it stored in the `bvoxfile` variable, you need to

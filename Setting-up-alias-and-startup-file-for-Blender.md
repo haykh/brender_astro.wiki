@@ -11,7 +11,7 @@
     ```sh
     alias blender='/Applications/blender.app/Contents/MacOS/blender -P /path/to/brender/intialize_blender/init_script.py'
     ```
-5. Restart the terminal. Now every time you do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting, render and camera.
+5. Restart the terminal. Now every time we do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting, render and camera.
 
 6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for coding + visualization.
 
@@ -20,7 +20,7 @@ Now run `$ blender` from the terminal. You should see two Blender windows like [
 ![macos_blender_windows](https://i.imgur.com/9EYTzDD.png)
 
 From left to right:
-- code editor in case you want to run or edit a large script;
+- code editor in case we want to run or edit a large script;
 - python console that uses Blender's bundled Python 3 (most of the time we'll be using this console);
 - 3D viewport with all the objects of our scene;
 - rendered image, which is now just empty.
