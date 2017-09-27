@@ -15,5 +15,6 @@
 
 6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for coding + visualization.
 
-7. Now run `$ blender` from the terminal. You should see two blender windows.
+7. Now run `$ blender` from the terminal. You should see two Blender windows like (this)[https://i.imgur.com/9EYTzDD.png].
+
 ![macos_blender_windows](https://i.imgur.com/9EYTzDD.png)
