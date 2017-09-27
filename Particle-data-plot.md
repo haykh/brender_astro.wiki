@@ -1,5 +1,7 @@
 In this tutorial we will learn how to do a 3D scatter plot of particles, given their (x, y, z) coordinates and species. Again, all the functions can be used in general for any raw data.
 
+> Example `.py` file with all the code can be found [here](https://github.com/haykh/brender_astro/tree/master/examples/particle_plot).
+
 ### Generating raw particle data (for TRISTAN)
 For simplicity we will first save the particle data to the `.dat` file before importing it. Again, the normalization will be done, so that all the coordinates lie in the 2x2 cube.
 ```python

@@ -12,6 +12,7 @@
 - [Plotting 3D volumetric data][voxel]
 - [Visualizing particles][prtl]
 - [Plotting the field lines][fldln]
+- [Examples][examp]
 
 [inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
 [conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
@@ -19,5 +20,6 @@
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
 [fldln]: https://github.com/haykh/brender_astro/wiki/Field-line-plot
+[examp]: https://github.com/haykh/brender_astro/tree/master/examples
 
 > Some of the features are copied from [AstroBlend](http://www.astroblend.com/).

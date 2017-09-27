@@ -18,6 +18,8 @@
     * [Visualizing field lines](https://github.com/haykh/brender_astro/wiki/Field-line-plot#visualizing-field-lines)
 
 ---
+- [Examples][examp]
+---
 - [Blender installation][inst]
 - [Configuring Blender startup][conf]
 
@@ -28,3 +30,4 @@
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
 [fldln]: https://github.com/haykh/brender_astro/wiki/Field-line-plot
+[examp]: https://github.com/haykh/brender_astro/tree/master/examples

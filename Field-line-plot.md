@@ -1,5 +1,7 @@
 Again, BRender built-in function can take completely arbitrary raw data of field line trajectories. Here, however, we will also discuss how to generate such trajectories for TRISTAN output data.
 
+> Example `.py` file with all the code can be found [here](https://github.com/haykh/brender_astro/tree/master/examples/field_lines_plot).
+
 ### Making trajectories
 The parameters that go into `brender.generateFieldlines()` function are somewhat more complicated, but the default values will presumably work for most of the cases.
 ```python
@@ -25,7 +27,11 @@ trajectories = brender.generateFieldlines(fname, density, keys, n_traj, max_dist
 We then do:
 ```python
 name = 'b-field' # <-- name can be specified
-curve_obj = brender.createFieldlines(name, trajectories)
+intens = 1.
+col = (1, 1, 1)
+curve_obj = brender.createFieldlines(name, trajectories, intens = intens, col = col)
+# `intens` and `col` are optional arguments
+# if they're not specified, default values will be applied
 ```
 This generates an object (curve collection) that mimics the field-lines estimated from the 3D grid data above. The brightness and color of field lines can be adjusted in the Materials tab later (adjust the `Emit` value in the `Shading` menu).
 

@@ -32,7 +32,6 @@ If you want to explore the attributes further, feel free to navigate cursor on d
 
 ![cam](https://media.giphy.com/media/xT9IgKNMXqJA97aZPO/giphy.gif)
 
-
 ### Rendering
 
 Let us first assign a render directory and a desired tag-name for the rendered images.
@@ -48,19 +47,26 @@ Now if we want to render an image from the active camera we simply run:
 render.render()
 ```
 
-This is handy if we're doing multiple shots, but if we just want to look at a single snapshot, it's probably easier to press `F12` for quick render. The result will be shown in one of the Blender windows.
+This is handy if we're doing multiple shots, but if we just want to look at a single snapshot, it's probably easier to press `F12` (`fn+F12` for Mac) for quick render. The result will be shown in one of the Blender windows.
 
 We can also change the resolution of our render by doing
 ```python
 brender.Render.set_resolution(1000, 1000) # <- these are the values I usually use
 ```
 
+> [Here](https://github.com/haykh/brender_astro/tree/master/examples/making_movie) is the example of how one can make a movie with `render.render()` and `brender.Camera`.
+
 ### Bounding box
 
 In some cases we'll need a simple bounding box to make a 3D image more clear for perception. In BRender we can simply do:
 
 ```python
-b_box = brender.createBoundingBox('A')
+col = (0., 0.7, 0.8) # <-- color in RGB format
+intens = 0.5 # <-- emission intensity
+b_box = brender.createBoundingBox('A', col=col, intens=intens)
+# `col` and `intens` are optional arguments
+# if they're not specified, default values will be applied
+# they can be adjusted later from the Materials tab
 ```
 
 ![Bounding box](https://i.imgur.com/qwJ7SaH.png)
@@ -85,7 +91,12 @@ name = 'neutron_star'
 size = 0.05 # <-- this specifies the size
 ns_obj = brender.createNetronStar(name, size) # <-- loc = (X,Y,Z) and color = (R,G,B) are optional parameters here
 ```
-You can later adjust all the parameters from the Properties tab.
+You can later adjust all the parameters from the Properties tab, or you can also do this with a script:
+```python
+ns_obj.scale = (0.07, 0.07, 0.07)
+ns_obj.location = (1., 0.0, 0.0)
+ns_obj.color = (0.4, 0.1, 0.6)
+```
 
 ### Deleting the object
 

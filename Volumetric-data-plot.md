@@ -1,5 +1,8 @@
 Before starting this section make sure to have a camera set up. Also if there's a bounding box in the scene, it's generally easier to navigate and understand the directions in space. So before moving forward, check [previous tutorial](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender) on basics of BRender.
 
+> Example `.py` file with all the code can be found [here](https://github.com/haykh/brender_astro/tree/master/examples/volumetric_plot).
+
+
 ### Generating VOXEL data
 In general BRender is not constrained to any specific code output, and can be fed by any sort of Blender VOXEL (volumetric pixel) data file generated in advance. So if you know how to generate a `.bvox` file from a specific code output, feel free to skip to the next section where we'll be making a volumetric plot.
 
