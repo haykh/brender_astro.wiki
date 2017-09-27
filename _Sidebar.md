@@ -9,9 +9,15 @@
     * [Deleting object](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#deleting-the-object)
     * [Interactive viewport](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#interactive-viewport)
 4. [Volumetric data][voxel]
+    * [Generating VOXEL](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#generating-voxel-data)
+    * [Making volume plot](https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot#making-volumetric-plot)
+5. [Particle data][prtl]
+    * [Exporting raw data](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#generating-raw-particle-data-for-tristan)
+    * [Making particle plot](https://github.com/haykh/brender_astro/wiki/Particle-data-plot#making-particle-plot)
 
 [hom]: https://github.com/haykh/brender_astro/wiki
 [inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
 [conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
+[prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
