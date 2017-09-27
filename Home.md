@@ -1,16 +1,21 @@
 # BRender
 ## Python-based data visualization module for Blender
 
-### Step-by-step guide (OS X)
+### Step-by-step guide
 
-1. [Installing and configuring Blender][inst]
-2. [Setting up alias and startup file for Blender][conf]
-3. [Basics of BRender][basic]
-4. [Volumetric data plot][voxel]
+- [Installing and configuring Blender][inst]
+- [Setting up alias and startup file for Blender][conf]
+
+### Working with BRender
+
+- [Basics of BRender][basic]
+- [Volumetric data plot][voxel]
+- [Particle data][prtl]
 
 [inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
 [conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
+[prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
 
 > Some of the features are copied from [AstroBlend](http://www.astroblend.com/).
