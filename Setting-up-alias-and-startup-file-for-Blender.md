@@ -15,6 +15,14 @@
 
 6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for coding + visualization.
 
-7. Now run `$ blender` from the terminal. You should see two Blender windows like [this](https://i.imgur.com/9EYTzDD.png).
+Now run `$ blender` from the terminal. You should see two Blender windows like [this](https://i.imgur.com/9EYTzDD.png).
 
 ![macos_blender_windows](https://i.imgur.com/9EYTzDD.png)
+
+From left to right:
+- code editor in case you want to run or edit a large script;
+- python console that uses Blender's bundled Python 3 (most of the time we'll be using this console);
+- 3D viewport with all the objects of our scene;
+- rendered image, which is now just empty.
+
+In 3D viewport you should already see a camera and an "Empty" object created. The latter is basically a point where the camera is directed. 
