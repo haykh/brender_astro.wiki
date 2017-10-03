@@ -3,16 +3,16 @@
 2. Do `$ git clone https://github.com/haykh/brender_astro.git` to clone the repo.
 3. The library and all the necessary files will be downloaded to the current directory.
 
-We'll next download and install the main Blender app. This requires several hundreds MB of disk space, so be prepared.
+We'll next download the Blender app. This requires several hundreds MB of disk space, so be prepared.
 
 ### Installing and configuring Blender
-1. Download Blender app from [here](https://www.blender.org/download/).
-2. Drag and drop Blender app to the Applications folder.
-> We then need to adjust some of the Blender import/export files. You can do it manually following steps 3-6, or if you have version 2.79 you can simply download the already fixed files and replace the original ones (see step 7).
+1. Download Blender 2.76 from [here](http://download.blender.org/release/Blender2.76/blender-2.76-linux-glibc211-x86_64.tar.bz2).
+2. Extract the archive.
+> We then need to adjust some of the Blender import/export files. You can do it manually following steps 3-6, or you can simply download the already fixed files and replace the original ones (see step 7).
 
-3. Navigate to the following folder (`2.**` is your Blender version, which in my case is `2.79`):
+3. Navigate to the following folder:
 	```sh
-	$ cd /Applications/blender.app/Contents/Resources/2.**/scripts/addons/io_scene_obj/
+	$ cd /path/to/blender/2.76/scripts/addons/io_scene_obj/
 	```
 4. Open `import_obj.py` and add these two lines:
 	```python
@@ -30,10 +30,8 @@ We'll next download and install the main Blender app. This requires several hund
 	```python
 	# ...
 	if emit_value > 1e-6:
-	    if use_cycles:
-	        print("WARNING, currently unsupported emit value, skipped.")
-	    # We have to adapt it to diffuse color too...
-	    emit_value /= sum(context_material.diffuse_color) / 3.0
+        # We have to adapt it to diffuse color too...
+        emit_value /= sum(context_material.diffuse_color) / 3.0
 	# context_material.emit = emit_value # <- COMMENT THIS LINE OUT (BRender)
 	if not do_ambient:
 		context_material.ambient = 0.0
@@ -52,10 +50,10 @@ We'll next download and install the main Blender app. This requires several hund
     # ...
 	```
 
-7. Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files) for Blender 2.79, so you can just download and replace the original ones which are in here `/Applications/blender.app/Contents/Resources/2.79/scripts/addons/io_scene_obj/`.
+7. Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files/2.76_tigressdata) for Blender 2.76, so you can just download and replace the original ones which are in here `/path/to/blender/2.76/scripts/addons/io_scene_obj/`.
 
-### Configuring Blender's bundled python
-- For Blender version 2.79 (on Mac) do:
+<!-- ### Configuring Blender's bundled python -->
+<!-- - For Blender version 2.79 (on Mac) do:
 	```sh
 	$ bash setup_python.sh
 	```
@@ -66,4 +64,4 @@ We'll next download and install the main Blender app. This requires several hund
 	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
 	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
 	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
-	```
+	``` -->

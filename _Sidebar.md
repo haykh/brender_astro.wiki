@@ -20,12 +20,18 @@
 ---
 - [Examples][examp]
 ---
-- [Blender installation][inst]
-- [Configuring Blender startup][conf]
+- Blender installation
+    - [on Mac][inst1]
+    - [on tigress][inst2]
+- Configuring Blender startup
+    - [on Mac][conf1]
+    - [on tigress][conf2]
 
 [hom]: https://github.com/haykh/brender_astro/wiki
-[inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
-[conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
+[inst1]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
+[inst2]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
+[conf1]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
+[conf2]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot

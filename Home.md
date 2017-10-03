@@ -3,8 +3,12 @@
 
 ### Step-by-step guide
 
-- [Installing and configuring Blender][inst]
-- [Setting up alias and startup file for Blender][conf]
+- Installing and configuring Blender
+    - [on MacOS][inst1]
+    - [on tigressdata machine][inst2]
+- Setting up alias and startup file for Blender
+    - [on MacOS][conf1]
+    - [on tigressdata machine][conf2]
 
 ### Working with BRender
 
@@ -14,8 +18,10 @@
 - [Plotting the field lines][fldln]
 - [Examples][examp]
 
-[inst]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
-[conf]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
+[inst1]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
+[inst2]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
+[conf1]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
+[conf2]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
