@@ -69,8 +69,16 @@ This creates a cube and fills it in according to voxel data. Below is a renderin
 
 ![volrender](https://i.imgur.com/Ib4GKVh.png)
 
+> If you don't know the shape in advance, you can use the following code:
+```python
+# fname = full path to hdf5 file
+# key = any of the keys that has the right shape
+shape = np.array(to_bvox.getShape(fname, key))
+shape = shape / (2.* shape.min()) # normalization
+```
+---
 Again, feel free to play around with all the parameters including the colormap and the intensity in the Textures tab as shown below (or [here](https://giphy.com/gifs/3ov9jNmobxXefLjFEQ/fullscreen)).
 
 > We can also enable the interactive viewport to look at the result from different angles on the fly (see [this link](https://github.com/haykh/brender_astro/wiki/Basics-of-BRender#interactive-viewport) on how to do this).
 
-![cmap](https://lh4.googleusercontent.com/hHkG2U8msJOkyhxaDj3YBaY3t7V0zJ_tsbV8fLojLTRuqEB1P-9BWdW8z4o11ZZPKCv4vk3djZljs_k=w1920-h935)
+![cmap](https://media.giphy.com/media/3o7aCQjCZHhuoi0mv6/giphy.gif)

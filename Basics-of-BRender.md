@@ -81,7 +81,7 @@ b_box.dimensions = (2, 1, 7)
 
 We can also change the material parameters, such as the emission intensity for the bounding box (or anything else). The easiest way to do this is to access the material tab in the Properties and adjust the relevant numbers (see the animation below or [here](https://giphy.com/gifs/3ohhwFIRqW0JrctLTW/fullscreen)).
 
-![bbox color](https://lh3.googleusercontent.com/agsSGOy74QGDdZl9VENWSBHslLJC6O--aiqwk-Yy_TFjFA9bzO56HnYiJLQWOHTTeleXnvlHyMLB-tQ=w1920-h935)
+![bbox color](https://media.giphy.com/media/l378cVeGtfLYGj4K4/giphy.gif)
 
 ### Creating a neutron star
 
