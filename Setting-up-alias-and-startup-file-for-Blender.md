@@ -7,7 +7,7 @@
 3. Modify the path in the 2-nd line writing the correct path to the downloaded repo.
 4. Open `bash_profile` with `$ open -e ~/.bash_profile` and add the following line with a correct path to the downloaded repo:
     ```sh
-    alias blender='/Applications/blender.app/Contents/MacOS/blender -P /path/to/brender/intialize_blender/init_script.py'
+    alias blender='/Applications/blender.app/Contents/MacOS/blender -P /path/to/brender/initialize_blender/init_script.py'
     ```
 5. Restart the terminal. Now every time we do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting.
 
