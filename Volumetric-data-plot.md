@@ -58,11 +58,12 @@ cmap = [[0.0, # <-- this is the position of the first color tag
             (0, 0, 1, 0.5)],
         [1,
             (1, 0, 0, 1.)]]
-intens = 20.
+intens = 10.
+shape = (2, 2, 2) # <-- any desired shape
 ```
 We now can make a volumetric plot:
 ```python
-volume_cube = brender.createVolumePlot(bvoxfile, cmap, name, intens)
+volume_cube = brender.createVolumePlot(bvoxfile, cmap, name, intens, shape = shape)
 ```
 This creates a cube and fills it in according to voxel data. Below is a rendering result of such a plot.
 
