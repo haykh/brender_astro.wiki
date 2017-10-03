@@ -18,10 +18,10 @@
 - [Plotting the field lines][fldln]
 - [Examples][examp]
 
-[inst1]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
-[inst2]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender
-[conf1]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
-[conf2]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender
+[inst1]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender-on-mac
+[inst2]: https://github.com/haykh/brender_astro/wiki/Installing-and-configuring-Blender-on-tigressdata
+[conf1]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender-on-mac
+[conf2]: https://github.com/haykh/brender_astro/wiki/Setting-up-alias-and-startup-file-for-Blender-on-tigressdata
 [basic]: https://github.com/haykh/brender_astro/wiki/Basics-of-BRender
 [voxel]: https://github.com/haykh/brender_astro/wiki/Volumetric-data-plot
 [prtl]: https://github.com/haykh/brender_astro/wiki/Particle-data-plot
