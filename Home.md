@@ -10,6 +10,8 @@
     - [on MacOS][conf1]
     - [on tigressdata machine][conf2]
 
+> For _tigressdata_ users: unfortunately for tigressdata system we are unable to install `h5py` library for the Blender-bundled python 3. Thus, you'll not be able to read `hdf5` files and generate output from __inside__ of Blender console. Instead, read and generate files from the outer python (e.g., do `$ module load anaconda3` to load anaconda) using `particle_output` and `to_bvox` modules included in the BRender repo.
+
 ### Working with BRender
 
 - [Basics of BRender][basic]

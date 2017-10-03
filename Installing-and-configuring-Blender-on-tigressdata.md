@@ -51,17 +51,3 @@ We'll next download the Blender app. This requires several hundreds MB of disk s
 	```
 
 7. Just in case, I added two of those `.py` files [here](https://github.com/haykh/brender_astro/tree/master/blender_files/2.76_tigressdata) for Blender 2.76, so you can just download and replace the original ones which are in here `/path/to/blender/2.76/scripts/addons/io_scene_obj/`.
-
-<!-- ### Configuring Blender's bundled python -->
-<!-- - For Blender version 2.79 (on Mac) do:
-	```sh
-	$ bash setup_python.sh
-	```
-	from the `setup_python/` directory (where the `get-pip.py` file is). This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender, and `matplotlib` to be able to convert data to `.bvox`.
-
-- For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have Blender's bundled python run the `get-pip.py` file (to install `pip`), and then run the newly installed Blender's bundled pip to install `h5py` and `matplotlib`. Something like this:
-	```sh
-	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
-	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
-	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
-	``` -->

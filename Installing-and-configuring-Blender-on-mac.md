@@ -59,11 +59,10 @@ We'll next download and install the main Blender app. This requires several hund
 	```sh
 	$ bash setup_python.sh
 	```
-	from the `setup_python/` directory (where the `get-pip.py` file is). This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender, and `matplotlib` to be able to convert data to `.bvox`.
+	from the `setup_python/` directory (where the `get-pip.py` file is). This will install `pip` using the `get-pip.py` file (from the same directory as the `.sh` file) in the bundled python and will then install `h5py` which is necessary for loading `hdf5` files in the Blender.
 
-- For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have Blender's bundled python run the `get-pip.py` file (to install `pip`), and then run the newly installed Blender's bundled pip to install `h5py` and `matplotlib`. Something like this:
+- For newer/older versions you can try adjusting the directory in the `.sh` file, but since the python version can change, this might not work. Anyway, in general the idea is to have Blender's bundled python run the `get-pip.py` file (to install `pip`), and then run the newly installed Blender's bundled pip to install `h5py`. Something like this:
 	```sh
 	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/python get-pip.py
 	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install h5py
-	$ /path/to/blender.app/Contents/Resources/2.XX/python/bin/pip install matplotlib
 	```

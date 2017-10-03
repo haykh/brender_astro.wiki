@@ -5,6 +5,7 @@ In this tutorial we will learn how to do a 3D scatter plot of particles, given t
 ### Generating raw particle data (for TRISTAN)
 For simplicity we will first save the particle data to the `.dat` file before importing it. Again, the normalization will be done, so that all the coordinates lie in the 2x2 cube.
 ```python
+ # For tigressdata do this whole procedure from outside Blender python console
 out_path = '/output/directory/' # <-- make sure to have slash in the end
 fname = '/path/to/data/file/prtl.tot.001' # <-- this filename is specific to TRISTAN hdf5 file
 n_particles = 20000 # <-- number of particles per each sort (electron, positrons)

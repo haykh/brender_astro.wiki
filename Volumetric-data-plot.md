@@ -8,7 +8,8 @@ In general BRender is not constrained to any specific code output, and can be fe
 
 Here we'll discuss how to generate a `.bvox` file for TRISTAN output (`hdf5`), which will be later used to make a plot. We first need to specify several paths and names (all this is done in the Blender console):
 
-```python  
+```python
+# For tigressdata do this whole procedure from outside Blender python console
 out_path = '/output/dir/for/bvox/' # <-- make sure to have slash in the end
 fname = '/code/output/dir/flds.tot.001' # <-- this one is specifically a TRISTAN output file
 prefix = 'dens' # <-- this is the prefix name of the file, in our case - density
@@ -43,7 +44,7 @@ max_val = 0.1 # <-- our function does the following val[val > max_val] = max_val
 ```
 Ok, now we are ready to output a `.bvox` file in the directory specified above.
 ```python
-import to_bvox
+import to_bvox # <-- this won't work for tigressdata if you're doing it inside Blender python console
 bvoxfile = to_bvox.makeBvox(out_path, fname, valueFunc, normalizeFunc, max_val, prefix)
 # now bvoxfile is a string containing the path to the generated .bvox file
 ```
