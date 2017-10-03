@@ -11,7 +11,7 @@
     ```
 5. Restart the terminal. Now every time we do `$ blender` in the terminal, the Blender app will launch pre-running the `init_script.py`, which imports the module and does a quick setup of lighting.
 
-6. Copy `initialize_blender/startup.blend` file to `/Users/%user%/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for script-based visualization.
+6. Copy `initialize_blender/mac/startup.blend` file to `/Users/<user>/Library/Application Support/Blender/2.**/config`. This will set a default working screen that (for me) fits the best for script-based visualization.
 
 Now once you run:
 ```sh
@@ -29,4 +29,4 @@ from the terminal, you should see two Blender windows (especially convenient if 
 - (_middle_) rendered image will be displayed here, which is now just empty
 - (_right_) `Properties` tab with all the material and object properties
 
-Feel free to readjust sizes and positions of each screen.
+7. You can also configure your own workspace layout (consoles, 3d viewports etc) and save it as default by doing `Ctrl+U`.
