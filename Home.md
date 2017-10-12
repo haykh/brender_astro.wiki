@@ -1,6 +1,8 @@
 # BRender
 ## Python-based data visualization module for Blender
 
+### _Updated library to be posted soon_
+
 ### Step-by-step guide
 
 - Installing and configuring Blender
